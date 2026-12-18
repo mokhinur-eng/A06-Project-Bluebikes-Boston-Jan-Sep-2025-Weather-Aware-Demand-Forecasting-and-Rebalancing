@@ -6,7 +6,7 @@ BA775 Business Analytics Toolbox, Boston University · Section A06 · Fall 2025
 
 > **In one sentence.** Nine months of Boston Bluebikes trips, joined with daily weather in a relational data model, show when and where the city rides and how heat and rain reshape demand. The results are published as two interactive Tableau dashboards and two data stories aimed at the people who move bikes between stations.
 
-[**Article on the portfolio**](https://claude.ai/artifact/FpMH9DyEhjjWvwe9kiX2Rh#p-bikes) · [Notebook in Colab](https://colab.research.google.com/drive/1Fpzkx0RnaJVrT5pT-3B1S6dmDLnZoYGI?usp=sharing)
+[**Article on the portfolio**](https://mokhinur-eng.github.io/#p-bikes) · [Notebook in Colab](https://colab.research.google.com/drive/1Fpzkx0RnaJVrT5pT-3B1S6dmDLnZoYGI?usp=sharing)
 
 ---
 
@@ -84,4 +84,4 @@ The analysis notebook is `A06-Bluebikes-Weather-Forecasting.ipynb`. GitHub canno
 
 Section A06: Emily Su, Vishesh Goyal, Grace Kung, Mokhinur Talibzhanova, Anton Falk.
 
-Contact: [mokhinur@bu.edu](mailto:mokhinur@bu.edu) · [Portfolio](https://claude.ai/artifact/FpMH9DyEhjjWvwe9kiX2Rh)
+Contact: [mokhinur@bu.edu](mailto:mokhinur@bu.edu) · [Portfolio](https://mokhinur-eng.github.io/)
